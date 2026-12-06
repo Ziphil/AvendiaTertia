@@ -9,12 +9,12 @@
     \meta|name="twitter:card",content="summary"|;
     \meta|name="twitter:site",content="@Ziphil"|;
     \meta|property="og:url",content="http://ziphil.com/fennese/database/4.html"|;
-    \meta|property="og:title",content="大図書館信仰"|;
-    \meta|property="og:description",content="大図書館信仰"|;
+    \meta|property="og:title",content="天楼信仰"|;
+    \meta|property="og:description",content="天楼信仰"|;
     \link|rel="icon",href="https://ziphil.com/material/ogp/2.png"|;
     \link|rel="stylesheet",type="text/css",href="/style/16.css"|;
     \script|src="/program/script/22.js"|;
-    \title<大図書館信仰>
+    \title<天楼信仰>
   >
   \body<
 
@@ -37,7 +37,7 @@
       \div|class="hero-inner"|<
         \div|class="hero-top"|<
           \img|class="hero-top-image",src="/material/fennese/2.svg",alt=""|;
-          \h1|class="hero-top-title"|<Локдитташрошетоккато>
+          \h1|class="hero-top-title"|<Лофжучларошетоккато>
         >
         \div|class="hero-catch"|<
           \p|class="hero-catch-main"|<
@@ -102,18 +102,18 @@
         \div|class="world-content"|<
           \article|class="book",data-fade="before"|<
             \hgroup|class="book-heading"|<
-              \h2|class="book-heading-text",data-language="fennese"|<Локдитташо \span|class="diacritic",data-kind="a"|<и> локситташо>
-              \div|class="book-heading-text",data-language="japanese"|<図書館と司書>
+              \h2|class="book-heading-text",data-language="fennese"|<Лофжучло \span|class="diacritic",data-kind="a"|<и> локситташо>
+              \div|class="book-heading-text",data-language="japanese"|<天楼と司書>
             >
             \div|class="book-content"|<
               \div|class="book-parallel"|<
                 \p|class="book-parallel-paragraph",data-language="fennese"|<
-                  Ве “легубчи” суко локдитташо, доччалувро \span|class="nowrap"|<пех\span|class="diacritic",data-kind="g"|<е>> тулка \span|class="diacritic",data-kind="a"|<и> зохука.
-                  Везле лодизла фежучловас лабисровсаз лефиххатес, \span|class="diacritic",data-kind="a"|<и> дуддимо саг “лофжучло” себнухроз “локдитташо”.
+                  Ве “легубчи” асуко ҕуззо, доччалувро \span|class="nowrap"|<пех\span|class="diacritic",data-kind="g"|<е>> тулка \span|class="diacritic",data-kind="a"|<и> зохука.
+                  Везле лодизла фежучловас лабисровсаз лефиххатес, \span|class="diacritic",data-kind="a"|<и> дуддимо саг “лофжучло”, ибал додучфук точ “локдитташо”.
                 >
                 \p|class="book-parallel-paragraph",data-language="japanese"|<
-                  「彼方」には、あらゆる知識と創作物を収める図書館がある。
-                  それは天へ伸びる塔の形をしており、それゆえ「図書館」に加えて「塔」と呼ばれることもある。
+                  「彼方」には、あらゆる知識と創作物を収める建造物がある。
+                  それは天へ伸びる塔の形をしており、それゆえ「塔」や「天楼」と呼ばれ、比喩的に「図書館」と呼ばれることがある。
                 >
               >
               \div|class="book-parallel"|<
@@ -123,19 +123,19 @@
                 >
                 \p|class="book-parallel-paragraph",data-language="japanese"|<
                   唯一神がこれを管理し、「司書」と呼ばれる。
-                  図書館は無限に広く、あらゆる創作を収めても満ちることはないが、神の保守によって整然と保たれている。
+                  塔は無限に広く、あらゆる創作を収めても満ちることはないが、神の保守によって整然と保たれている。
                 >
               >
               \div|class="book-parallel"|<
                 \p|class="book-parallel-paragraph",data-language="fennese"|<
-                  Коддеву лемицки адосаук зохук, лодуззук адонниц бавус тосевах ве лекдитташе.
+                  Коддеву лемицки адосаук зохук, лодуззук адонниц бавус тосевах ве лефжучле.
                   Тедди \span|class="nowrap"|<х\span|class="diacritic",data-kind="g"|<е>д> аннужез гутаккут ажжос.
-                  Анушар ӈ’ ажжа таду васухла лесдукес тево у локдитташо.
+                  Анушар ӈ’ ажжа таду васухла лесдукес тево у лофжучло.
                 >
                 \p|class="book-parallel-paragraph",data-language="japanese"|<
-                  現世で創作が行われると、その複製が大図書館に収蔵される。
+                  現世で創作が行われると、その複製が塔に収蔵される。
                   ここでは何も失われることがない。
-                  しかし、生者が図書館のある地に立ち入ることはできない。
+                  しかし、生者が塔のある地に立ち入ることはできない。
                 >
               >
             >
@@ -167,11 +167,11 @@
               >
               \div|class="book-parallel"|<
                 \p|class="book-parallel-paragraph",data-language="fennese"|<
-                  Лес аззинозам домоштиорзам еко локдитташо а зедор, кедде зале у \span|class="nowrap"|<лузз\span|class="diacritic",data-kind="g"|<е>> тулкут \span|class="diacritic",data-kind="a"|<и> зохукот суклут це лецути \span|class="diacritic",data-kind="a"|<и> таду у фадунла фидданук зохукла.
+                  Лес аззинозам домоштиорзам еко лофжучло а зедор, кедде зале у \span|class="nowrap"|<лузз\span|class="diacritic",data-kind="g"|<е>> тулкут \span|class="diacritic",data-kind="a"|<и> зохукот суклут це лецути \span|class="diacritic",data-kind="a"|<и> таду у фадунла фидданук зохукла.
                   Адохеззалуе \span|class="nowrap"|<б\span|class="diacritic",data-kind="g"|<о>в> бозумак зачубрев, \span|class="diacritic",data-kind="a"|<и> лофжучло аччаҕисоз ажжа логвуллут.
                 >
                 \p|class="book-parallel-paragraph",data-language="japanese"|<
-                  迎えられた魂にとって、あらゆる知と創作に触れながら自らも創作を続けられる図書館は楽園となる。
+                  迎えられた魂にとって、あらゆる知と創作に触れながら自らも創作を続けられる塔は楽園となる。
                   死者の創作もまた収蔵され、塔は永遠に成長し続ける。
                 >
               >
@@ -186,12 +186,12 @@
               \div|class="book-parallel"|<
                 \p|class="book-parallel-paragraph",data-language="fennese"|<
                   Богун ек ажжа левчез зохукев, та зохукло виктоӈ.
-                  \span|class="nowrap"|<Ж\span|class="diacritic",data-kind="g"|<о>с> таурресуак нуззап \span|class="diacritic",data-kind="a"|<и> сезуӈко докаддеро лохудае, сомевук фес асаукан ех диҕанноӈ, доччалув локдитташос.
+                  \span|class="nowrap"|<Ж\span|class="diacritic",data-kind="g"|<о>с> таурресуак нуззап \span|class="diacritic",data-kind="a"|<и> сезуӈко докаддеро лохудае, сомевук фес асаукан ех диҕанноӈ, доччалув лофжучлос.
                   Адозоцус чаб кос асаукан ух фес веззуххар \span|class="diacritic",data-kind="a"|<у> богбучар.
                 >
                 \p|class="book-parallel-paragraph",data-language="japanese"|<
                   問われるのは創作物の質ではなく、創作の誠実さである。
-                  拙い習作や後に否定された研究であっても、真摯に作られたのであれば図書館に収蔵される。
+                  拙い習作や後に否定された研究であっても、真摯に作られたのであれば塔に収蔵される。
                   ただし、手抜きや不正は認められない。
                 >
               >
