@@ -499,15 +499,10 @@ $myth-max-width: 640rpx;
 }
 
 [data-fade] {
-  transition: opacity 1s, translate 1s;
-  &[data-fade="before"] {
-    opacity: 0;
-    translate: 0px 48px;
-  }
-  &[data-fade="after"] {
-    opacity: 1;
-    translate: 0px 0px;
-  }
+  animation-timeline: view();
+  animation-name: fade;
+  animation-duration: 1ms;
+  animation-timing-function: linear;
 }
 
 .diacritic {
@@ -534,4 +529,20 @@ $myth-max-width: 640rpx;
 
 .nowrap {
   white-space: nowrap;
+}
+
+
+@keyframes fade {
+  0% {
+    opacity: 0;
+    translate: 0px 48px;
+  }
+  10% {
+    opacity: 0;
+    translate: 0px 48px;
+  }
+  25% {
+    opacity: 1;
+    translate: 0px 0px;
+  }
 }
