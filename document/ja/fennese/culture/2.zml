@@ -44,24 +44,24 @@
             \span|class="nowrap"|<доччалувро> \span|class="nowrap"|<пех\span|class="diacritic",data-kind="g"|<е> зохука.>
           >
           \p|class="hero-catch-sub"|<
-            \span|class="nowrap"|<Кес> \span|class="nowrap"|<сезуӈ \span|class="diacritic",data-kind="a"|<и> зохук у> \span|class="nowrap"|<виктоӈ,>\br;
+            \span|class="nowrap"|<Кес> \span|class="nowrap"|<ва сезуӈ \span|class="diacritic",data-kind="a"|<и> зохук у> \span|class="nowrap"|<виктоӈ,>\br;
             \span|class="nowrap"|<ч\span|class="diacritic",data-kind="g"|<о>к тес> \span|class="nowrap"|<довенцик теддес> \span|class="nowrap"|<хед зачубле.>
           >
         >
       >
     >
 
-    \article|class="myth",data-fade="before"|<
+    \article|class="myth"|<
       \div|class="myth-inner"|<
-        \hgroup|class="myth-heading"|<
-          \h2|class="myth-heading-text",data-language="fennese"|<Лофинароерушшако>
-          \div|class="myth-heading-text",data-language="japanese"|<創世神話>
+        \hgroup|class="heading"|<
+          \h2|class="heading-text",data-language="fennese"|<Лофинароерушшако>
+          \div|class="heading-text",data-language="japanese"|<創世神話>
         >
-        \section|class="myth-content"|<
+        \section|class="myth-content",data-fade="before"|<
           \div|class="myth-parallel"|<
             \p|class="myth-parallel-paragraph",data-language="fennese"|<
               \span|class="nowrap"|<Афф\span|class="diacritic",data-kind="g"|<е> седуки жуави,> \span|class="nowrap"|<асукно фино шитевот.>\br;
-              \span|class="nowrap"|<Вифунно зохукла,> \span|class="nowrap"|<\span|class="diacritic",data-kind="a"|<и> ҕалунно тедди фежучла гогина> \span|class="nowrap"|<чел хеззалуалос бозуӈка.>\br;
+              \span|class="nowrap"|<Вифунно зохукка,> \span|class="nowrap"|<\span|class="diacritic",data-kind="a"|<и> ҕалунно тедди фежучла гогина> \span|class="nowrap"|<чел хеззалуалос бозуӈка.>\br;
               \span|class="nowrap"|<Еро ӈа шожитао,> \span|class="nowrap"|<тадун саинла суака ч\span|class="diacritic",data-kind="g"|<о>к чикковот вебуссевот,> \span|class="nowrap"|<\span|class="diacritic",data-kind="a"|<и> зален бал ажжесот шелласиловас ех ут.>
             >
             \p|class="myth-parallel-paragraph",data-language="japanese"|<
@@ -98,6 +98,10 @@
 
     \article|class="world"|<
       \div|class="world-inner"|<
+        \hgroup|class="heading"|<
+          \h2|class="heading-text",data-language="fennese"|<Локкисго лоргуцлов>
+          \div|class="heading-text",data-language="japanese"|<世界の構造>
+        >
         \div|class="world-content"|<
           \article|class="book",data-fade="before"|<
             \hgroup|class="book-heading"|<
@@ -127,9 +131,9 @@
               >
               \div|class="book-parallel"|<
                 \p|class="book-parallel-paragraph",data-language="fennese"|<
-                  Коддеву лемицки адосаук зохук, лодуззук адонниц бавус тосевах ве лефжучле.
+                  Коддеву лемицки адосаук зохук, лодуззук адонниц бавус тосевах ве лофжучле.
                   Тедди \span|class="nowrap"|<х\span|class="diacritic",data-kind="g"|<е>д> аннужез гутаккут ажжос.
-                  Анушар ӈ’ ажжа таду васухла лесдукес тево у лофжучло.
+                  Анушар ӈ’ ажжа таду васухла лесдукес ва тево у лофжучло.
                 >
                 \p|class="book-parallel-paragraph",data-language="japanese"|<
                   現世で創作が行われると、その複製が塔に収蔵される。
@@ -141,7 +145,7 @@
           >
           \article|class="book",data-fade="before"|<
             \hgroup|class="book-heading"|<
-              \h2|class="book-heading-text",data-language="fennese"|<Лобӈаддулло зачубревах>
+              \h2|class="book-heading-text",data-language="fennese"|<Лобӈаддуско зачубревах>
               \div|class="book-heading-text",data-language="japanese"|<死後の選別>
             >
             \div|class="book-content"|<
@@ -156,7 +160,7 @@
               >
               \div|class="book-parallel"|<
                 \p|class="book-parallel-paragraph",data-language="fennese"|<
-                  Кес сезуӈан \span|class="diacritic",data-kind="a"|<и> зохукан у биктоӈ, тес тазиӈез зуӈоӈ лефжучлос шет \span|class="diacritic",data-kind="g"|<е> лезохукот лебизет доччалувлут, \span|class="diacritic",data-kind="a"|<и> таду саг габучла леггибчот.
+                  Кес ва сезуӈан \span|class="diacritic",data-kind="a"|<и> зохукан у биктоӈ, тес тазиӈез зуӈоӈ лефжучлос зел \span|class="diacritic",data-kind="g"|<е> лезохукот лебизет доччалувлут, \span|class="diacritic",data-kind="a"|<и> таду саг габучла леггибчот.
                   Фес чаб дуҕҕан, тес везлер \span|class="nowrap"|<ажж\span|class="diacritic",data-kind="g"|<о>> тизӈа досокуз вецдулла гожувтук це ловунце лобуддаде, “леруцли” лофжучловзам.
                 >
                 \p|class="book-parallel-paragraph",data-language="japanese"|<
@@ -166,7 +170,7 @@
               >
               \div|class="book-parallel"|<
                 \p|class="book-parallel-paragraph",data-language="fennese"|<
-                  Лес аззинозам домоштиорзам еко лофжучло а зедор, кедде зале у \span|class="nowrap"|<лузз\span|class="diacritic",data-kind="g"|<е>> тулкут \span|class="diacritic",data-kind="a"|<и> зохукот суклут це лецути \span|class="diacritic",data-kind="a"|<и> таду у фадунла фидданук зохукла.
+                  Лес аззинозам домоштиорзам еко лофжучло а зедор, кедде ва зале у \span|class="nowrap"|<лузз\span|class="diacritic",data-kind="g"|<е>> тулкут \span|class="diacritic",data-kind="a"|<и> зохукот суклут це лецути \span|class="diacritic",data-kind="a"|<и> ва таду у фадунла фидданук зохукла.
                   Адохеззалуе \span|class="nowrap"|<б\span|class="diacritic",data-kind="g"|<о>в> бозумак зачубрев, \span|class="diacritic",data-kind="a"|<и> лофжучло аччаҕисоз ажжа логвуллут.
                 >
                 \p|class="book-parallel-paragraph",data-language="japanese"|<
@@ -185,8 +189,8 @@
               \div|class="book-parallel"|<
                 \p|class="book-parallel-paragraph",data-language="fennese"|<
                   Богун ек ажжа левчез зохукев, та зохукло виктоӈ.
-                  \span|class="nowrap"|<Ж\span|class="diacritic",data-kind="g"|<о>с> таурресуак нуззап \span|class="diacritic",data-kind="a"|<и> сезуӈко докаддеро лохудае, сомевук фес асаукан ех диҕанноӈ, доччалув лофжучлос.
-                  Адозоцус чаб кос асаукан ух фес веззуххар \span|class="diacritic",data-kind="a"|<у> богбучар.
+                  \span|class="nowrap"|<Ж\span|class="diacritic",data-kind="g"|<о>с> таулкаресуак нуззап \span|class="diacritic",data-kind="a"|<и> сезуӈко докаддеро лохудае, сомевук фес асаукан ех диҕанноӈ, доччалув лофжучлос.
+                  Адозоцус чаб кос в’ асаукан ух фес веззуххар \span|class="diacritic",data-kind="a"|<у> богбучар.
                 >
                 \p|class="book-parallel-paragraph",data-language="japanese"|<
                   問われるのは創作物の質ではなく、創作の誠実さである。
@@ -197,7 +201,7 @@
               \div|class="book-parallel"|<
                 \p|class="book-parallel-paragraph",data-language="fennese"|<
                   Адодаумо аосулло суака бивассев.
-                  Чел тосозам маг мануж кебиавук зуаха зохукловах \span|class="diacritic",data-kind="a"|<и> занук хекла коса \span|class="nowrap"|<х\span|class="diacritic",data-kind="g"|<е>д> саук ух миффашук сомевук ажжоч. 
+                  Чел тосозам маг мануж кебиавук зуаха зохукловах \span|class="diacritic",data-kind="a"|<и> занук хекла коса ва \span|class="nowrap"|<х\span|class="diacritic",data-kind="g"|<е>д> саук ух миффашук сомевук ажжоч. 
                   Тосо еко коттуаво лозорковас лофинов, ковасвук фуӈал зохук бизоӈ.
                   Кодфино \span|class="nowrap"|<сегин\span|class="diacritic",data-kind="g"|<о>> гогино еко веззухло бобдуддала суака бивассев ажжа сов \span|class="diacritic",data-kind="g"|<о> зоркос.
                 >
