@@ -22,10 +22,15 @@ manager.registerElementFactory("footer", (transformer, document, element) => {
     self.addClassName("footer");
     self.appendElement("div", (self) => {
       self.addClassName("footer-inner");
-      if (scheme === "other") {
+      if (scheme === "fennese") {
         self.appendElement("p", (self) => {
           self.addClassName("footer-flavor");
-          self.appendTextNode("Hic situs est omnis divisus in partes tres…");
+          self.appendTextNode("Зорар ес тазиӈ ицца лофжучлос");
+        });
+      } else if (scheme === "other") {
+        self.appendElement("p", (self) => {
+          self.addClassName("footer-flavor");
+          self.appendTextNode("Hic sitvs est omnis divisvs in partes tres");
         });
       }
       self.appendElement("nav", (self) => {
