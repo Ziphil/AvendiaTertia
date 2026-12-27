@@ -25,7 +25,7 @@ manager.registerElementFactory("footer", (transformer, document, element) => {
       if (scheme === "fennese") {
         self.appendElement("p", (self) => {
           self.addClassName("footer-flavor");
-          self.appendTextNode("Зорар ес тазиӈ ицца лофжучлос");
+          self.appendTextNode("Зорар ес бо тазиӈ ицца лофжучлос");
         });
       } else if (scheme === "other") {
         self.appendElement("p", (self) => {
