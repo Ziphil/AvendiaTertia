@@ -91,7 +91,7 @@
   &[data-direction="previous"] {
     margin-block-end: 8rpx;
     padding-block-end: 8rpx;
-    border-block-end: solid 1rpx oklch(from var(--primary-color) l c h / 0.5);
+    border-block-end: solid 1rpx alpha(var(--primary-color), 0.5);
   }
   &[data-direction="previous"]::before {
     @include icon("regular", "\F077");
@@ -114,7 +114,7 @@
     color: var(--gray-color);
   }
   &:focus-visible {
-    outline: solid 2rpx oklch(from var(--secondary-color) l c h / 0.5);
+    outline: solid 2rpx alpha(var(--secondary-color), 0.5);
     outline-offset: 1rpx;
   }
 }

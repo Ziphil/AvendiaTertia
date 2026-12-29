@@ -57,7 +57,7 @@ $hero-light-height: 480px;
 .hero {
   --beam-lower-width: min(1200px, 95vw);
   --beam-upper-width: calc(var(--beam-lower-width) * 0.375);
-  background-color: oklch(from var(--main-background-color) l c h / 0.5);
+  background-color: alpha(var(--main-background-color), 0.5);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -70,7 +70,7 @@ $hero-light-height: 480px;
     inset-inline-start: 50%;
     translate: -50% 0%;
     border-radius: 50%;
-    background-color: oklch(from var(--primary-color) l c h / 0.5);
+    background-color: alpha(var(--primary-color), 0.5);
     filter: blur($hero-light-width / 2);
     position: absolute;
     content: "";
@@ -114,7 +114,7 @@ $beam-count: 12;
   inset-inline: 50%;
   translate: -50% 0%;
   position: absolute;
-  background-image: linear-gradient(to bottom, transparent, oklch(from var(--primary-color) l c h / #{$pillar-max-alpha}));
+  background-image: linear-gradient(to bottom, transparent, alpha(var(--primary-color), $pillar-max-alpha));
   z-index: 0;
 }
 
@@ -135,7 +135,7 @@ $beam-count: 12;
   --alpha: calc(var(--position) / #{$beam-count + 1} * #{$pillar-max-alpha} * 0.75);
   width: var(--width);
   height: 1px;
-  background-image: linear-gradient(to right, transparent, oklch(from var(--primary-color) l c h / var(--alpha)) 37.5%, oklch(from var(--primary-color) l c h / var(--alpha)) 62.5%, transparent);
+  background-image: linear-gradient(to right, transparent, alpha(var(--primary-color), var(--alpha)) 37.5%, alpha(var(--primary-color), var(--alpha)) 62.5%, transparent);
 }
 
 .hero-top {
@@ -186,7 +186,7 @@ $beam-count: 12;
   font-weight: 275;
   font-family: var(--special-font-family);
   font-style: italic;
-  color: oklch(from var(--text-color) l c h / 0.75);
+  color: alpha(var(--text-color), 0.75);
   letter-spacing: 0.125em;
   text-indent: 0.125em;
   line-height: 1.5;
@@ -207,7 +207,7 @@ $beam-count: 12;
     inset-block: 0px;
     inset-inline: 0px;
     border-radius: 50%;
-    background-color: oklch(from var(--primary-color) l c h / 0.25);
+    background-color: alpha(var(--primary-color), 0.25);
     filter: blur(48px);
     position: absolute;
     content: "";
@@ -222,7 +222,7 @@ $beam-count: 12;
     font-size: 16px;
     font-weight: 300;
     font-family: var(--special-font-family);
-    color: oklch(from var(--primary-color) l c h / 0.75);
+    color: alpha(var(--primary-color), 0.75);
     letter-spacing: 0.25em;
     text-indent: 0.25em;
     text-transform: uppercase;
@@ -230,7 +230,7 @@ $beam-count: 12;
   &[data-language="japanese"] {
     font-size: 14px;
     font-weight: 300;
-    color: oklch(from var(--text-color) l c h / 0.5);
+    color: alpha(var(--text-color), 0.5);
     letter-spacing: 0.5em;
     text-indent: 0.5em;
   }
@@ -288,7 +288,7 @@ $myth-max-width: 640rpx;
   &[data-language="japanese"] {
     font-size: 14px;
     font-weight: 300;
-    color: oklch(from var(--text-color) l c h / 0.5);
+    color: alpha(var(--text-color), 0.5);
     letter-spacing: 0.125em;
     text-indent: 0.125em;
   }
@@ -303,7 +303,7 @@ $myth-max-width: 640rpx;
   &::before {
     width: 2px;
     height: 96px;
-    background-image: linear-gradient(to bottom, oklch(from var(--primary-color) l c h / 0.5), transparent);
+    background-image: linear-gradient(to bottom, alpha(var(--primary-color), 0.5), transparent);
     content: "";
   }
 }
@@ -342,14 +342,14 @@ $myth-max-width: 640rpx;
     font-size: 14px;
     font-weight: 300;
     font-family: var(--special-font-family);
-    color: oklch(from var(--text-color) l c h / 0.75);
+    color: alpha(var(--text-color), 0.75);
     letter-spacing: 0.25em;
     text-transform: uppercase;
   }
   &[data-language="japanese"] {
     font-size: 12px;
     font-weight: 300;
-    color: oklch(from var(--text-color) l c h / 0.5);
+    color: alpha(var(--text-color), 0.5);
     letter-spacing: 0.5em;
   }
 }
@@ -363,9 +363,9 @@ $myth-max-width: 640rpx;
 
 .book {
   padding-block: 48px;
-  background-color: oklch(from var(--main-background-color) l c h / 0.25);
-  border: solid 1px oklch(from var(--text-color) l c h / 0.25);
-  box-shadow: 0px 0px 32px 0px oklch(from var(--primary-color) l c h / 0.125);
+  background-color: alpha(var(--main-background-color), 0.25);
+  border: solid 1px alpha(var(--text-color), 0.25);
+  box-shadow: 0px 0px 32px 0px alpha(var(--primary-color), 0.125);
   position: relative;
   &::before {
     width: var(--spine-width);
@@ -411,7 +411,7 @@ $myth-max-width: 640rpx;
   &[data-language="japanese"] {
     font-size: 14px;
     font-weight: 300;
-    color: oklch(from var(--text-color) l c h / 0.5);
+    color: alpha(var(--text-color), 0.5);
     letter-spacing: 0.375em;
   }
 }
@@ -440,7 +440,7 @@ $myth-max-width: 640rpx;
   &[data-language="japanese"] {
     font-size: 14px;
     font-weight: 300;
-    color: oklch(from var(--text-color) l c h / 0.5);
+    color: alpha(var(--text-color), 0.5);
     letter-spacing: 0.125em;
   }
 }
@@ -463,19 +463,19 @@ $myth-max-width: 640rpx;
   padding-block: 16px;
   padding-inline: 16px;
   row-gap: 8px;
-  border: solid 1rpx oklch(from var(--primary-color) l c h / 0.25);
+  border: solid 1rpx alpha(var(--primary-color), 0.25);
   display: flex;
   flex-direction: column;
   align-items: center;
   transition: background-color 0.2s;
   &:not(:hover) {
-    background-color: oklch(from var(--main-background-color) l c h / 0.125);
+    background-color: alpha(var(--main-background-color), 0.125);
   }
   &:hover {
-    background-color: oklch(from var(--primary-color) l c h / 0.0625);
+    background-color: alpha(var(--primary-color), 0.0625);
   }
   &:focus-visible {
-    outline: solid 2px oklch(from var(--primary-color) l c h / 0.5);
+    outline: solid 2px alpha(var(--primary-color), 0.5);
     outline-offset: 2px;
   }
 }
@@ -486,7 +486,7 @@ $myth-max-width: 640rpx;
     font-size: 14px;
     font-weight: 300;
     font-family: var(--special-font-family);
-    color: oklch(from var(--primary-color) l c h / 0.75);
+    color: alpha(var(--primary-color), 0.75);
     letter-spacing: 0.25em;
     text-indent: 0.25em;
     text-transform: uppercase;
@@ -494,7 +494,7 @@ $myth-max-width: 640rpx;
   &[data-language="japanese"] {
     font-size: 12px;
     font-weight: 300;
-    color: oklch(from var(--text-color) l c h / 0.5);
+    color: alpha(var(--text-color), 0.5);
     letter-spacing: 0.5em;
     text-indent: 0.5em;
   }

@@ -281,7 +281,7 @@ body {
   padding-block: 12rpx;
   padding-inline-start: 12rpx;
   padding-inline-end: 16rpx;
-  background-color: oklch(from var(--item-color) l c h / 0.2);
+  background-color: alpha(var(--item-color), 0.2);
   border-inline-start: solid 6rpx var(--item-color);
   display: flex;
   &[data-level="5"] {

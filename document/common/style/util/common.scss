@@ -23,7 +23,7 @@ $monospace-letter-spacing: -0.05em;
 
 
 @function alpha($color, $alpha) {
-  @return oklch(from $color l c h / $alpha);
+  @return color-mix($color calc($alpha * 100%), transparent);
 }
 
 @function single-color($color) {

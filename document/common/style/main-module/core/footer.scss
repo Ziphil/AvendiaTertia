@@ -61,7 +61,7 @@
     border-inline-start: solid 1rpx var(--footer-text-color);
   }
   &:focus-visible {
-    outline: solid 2rpx oklch(from var(--footer-text-color) l c h / 0.5);
+    outline: solid 2rpx alpha(var(--footer-text-color), 0.5);
     outline-offset: 1rpx;
   }
 }
@@ -122,7 +122,7 @@ $footer-site-title-unit: 5.6rpx;
 .footer-icon-item {
   cursor: pointer;
   &:focus-visible {
-    outline: solid 2rpx oklch(from var(--footer-text-color) l c h / 0.5);
+    outline: solid 2rpx alpha(var(--footer-text-color), 0.5);
     outline-offset: 1rpx;
   }
   &[data-brand="twitter"]::before {

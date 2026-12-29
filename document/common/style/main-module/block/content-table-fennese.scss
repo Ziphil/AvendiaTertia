@@ -40,7 +40,7 @@ $content-item-skew-angle: -9deg;
   z-index: 0;
   &:not([data-disabled]) {
     cursor: pointer;
-    --filter: drop-shadow(0rpx 2rpx 4rpx oklch(from black l c h / 0.25));
+    --filter: drop-shadow(0rpx 2rpx 4rpx #{alpha(black, 0.25)});
   }
   &[data-disabled] {
     opacity: 0.5;
@@ -56,9 +56,9 @@ $content-item-skew-angle: -9deg;
     inset-block: 0rpx;
     inset-inline-start: 0rpx;
     inset-inline-end: 0rpx;
-    border: solid 1rpx oklch(from var(--primary-color) l c h / 0.75);
+    border: solid 1rpx alpha(var(--primary-color), 0.75);
     background-color: var(--main-background-color);
-    background-image: linear-gradient(to right, transparent 50%, oklch(from var(--secondary-color) l c h / 0.05) 50%);
+    background-image: linear-gradient(to right, transparent 50%, alpha(var(--secondary-color), 0.05) 50%);
     background-position: var(--background-position) 0%;
     background-size: 200% 100%;
     background-repeat: no-repeat;
