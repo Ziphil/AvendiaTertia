@@ -34,6 +34,9 @@ html {
 body {
   @include text-size-adjust;
   @include fennese-scheme;
+  --hero-background-color: #{alpha(hsl(25, 10%, 15%), 0.5)};
+  --book-background-color: #{alpha(hsl(25, 10%, 15%), 0.25)};
+  --spine-background-color: #{var(--main-background-color)};
   color: var(--text-color);
   font-family: $serif-font-family;
   font-weight: normal;
@@ -57,7 +60,7 @@ $hero-light-height: 480px;
 .hero {
   --beam-lower-width: min(1200px, 95vw);
   --beam-upper-width: calc(var(--beam-lower-width) * 0.375);
-  background-color: alpha(var(--main-background-color), 0.5);
+  background-color: var(--hero-background-color);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -363,7 +366,7 @@ $myth-max-width: 640rpx;
 
 .book {
   padding-block: 48px;
-  background-color: alpha(var(--main-background-color), 0.25);
+  background-color: var(--book-background-color);
   border: solid 1px alpha(var(--text-color), 0.25);
   box-shadow: 0px 0px 32px 0px alpha(var(--primary-color), 0.125);
   position: relative;
@@ -371,7 +374,7 @@ $myth-max-width: 640rpx;
     width: var(--spine-width);
     inset-block: 0px;
     inset-inline-start: 0px;
-    background-image: repeating-linear-gradient(to bottom, var(--main-background-color) 0px, var(--main-background-color) 31px, transparent 31px, transparent 32px);
+    background-image: repeating-linear-gradient(to bottom, var(--spine-background-color) 0px, var(--spine-background-color) 31px, transparent 31px, transparent 32px);
     background-position: 0px -12px;
     position: absolute;
     content: "";
